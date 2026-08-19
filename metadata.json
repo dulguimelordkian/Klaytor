@@ -1,0 +1,6 @@
+{
+  "name": "Klaaytor",
+  "description": "Intelligent AI healthcare assistant for patients, caregivers, medical students, and healthcare professionals to understand, organize, and navigate medical information safely.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
